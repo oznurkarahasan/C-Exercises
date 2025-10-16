@@ -1,0 +1,24 @@
+void fnc();
+
+int main() {
+  
+  int n = 3;
+  fnc(n);
+  
+  return 0;
+}
+
+void fnc(int n){
+  
+  if(n<1)
+    
+    return;
+  
+  else{
+    
+    printf("%d ",n);
+    fnc(n-1);
+    printf("..%d..",n);
+    }
+  
+  }

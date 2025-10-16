@@ -1,0 +1,3 @@
+Faktoriyel: 720 
+Faktoriyel: 120 
+Faktoriyel: 24 

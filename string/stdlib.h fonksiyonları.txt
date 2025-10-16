@@ -1,0 +1,39 @@
+rastgele=rand()%25;   //0 ie 25 arasında rastgele sayı üretmek.
+rastgele=5+rand()%20; //5 ile 25 arasında rastgele sayı üretmek.
+		//yukarıdakiler hep aynı sayıyı üretir. her seferinde farklı sayı için,
+srand(time(NULL)); //her defasında farklı sayı, ayrıca time.h kütüphanesi de eklenir 
+rastgele=5+rand()%25;
+
+strcat = gönderilen stringleri birleştirir. strcat(değişken1,değişken2);
+
+strncat = n karakter sayısına kadar birleştirir.
+
+strcpy = strcpy(kopya,kaynak);=>kaynağı kopyaya gönder.
+		2. değişken nerden kopyalancak, 1.değişken nereye kopyalancak
+strncpy = n=> kopyalanacak kaynak içerisinde kaç karakteri kopyalanacak?
+	  strncpy(kopya,kaynak,7);=>kaynağın ilk 7 karakterini kopyaya gönder.
+strlen = string uzunluğunu bulur. strlen("uzunluk")=7
+
+puts/gets = scanf de kullanıcının girdiği stringin boşluktan sonrasını almadığı
+	    için bu fonksiyon kullanılır.
+puts(değişken); gets(degisken);  scanf de olduğu gibi & kullanılmaz.
+
+strcmp = kendisine verilen iki katarı birbiriyle karşılaştırır.
+
+strncmp = n karakter sayısı kadar karşılaştırma yapar.
+
+strstr =Bir katar içinde, bir başka katarı arama.bir katar içinde aradığınız bir 
+katarı bulduğu takdirde bunun bellekteki adresini geriye döndürür. Yani dönen değer 
+çeşidi bir pointer'dır
+	*p;
+	ptr = strstr( adres, "koy" );
+#include<stdlib.h>
+atoi = verilen katarı(char), tamsayıya (int) çevirir.
+atof = verilen katarı, float a çevirir.
+
+	char str[10];
+	
+	scanf("%[^\n]s",str);    scanf enter a kadar okuma yapar.
+	printf("%s",str);
+
+strrev = stringi tersine çevirir.

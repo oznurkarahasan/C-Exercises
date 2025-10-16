@@ -1,0 +1,5 @@
+Girdiginiz sayilarin rakamlari toplami: 24
+Girdiginiz sayilarin rakamlari toplami: 8
+Girdiginiz sayilarin rakamlari toplami: 30
+Girdiginiz sayilarin rakamlari toplami: 6
+Girdiginiz sayilarin rakamlari toplami: 19

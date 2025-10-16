@@ -1,0 +1,5 @@
+Girdiginiz sayi 3 basamaklidir.
+Girdiginiz sayi 4 basamaklidir.
+Girdiginiz sayi 5 basamaklidir.
+Girdiginiz sayi 6 basamaklidir.
+Girdiginiz sayi 6 basamaklidir.

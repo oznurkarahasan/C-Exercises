@@ -1,0 +1,5 @@
+Girdiginiz sayilarin toplami: 10
+Girdiginiz sayilarin toplami: 28
+Girdiginiz sayilarin toplami: 36
+Girdiginiz sayilarin toplami: 21
+Girdiginiz sayilarin toplami: 45

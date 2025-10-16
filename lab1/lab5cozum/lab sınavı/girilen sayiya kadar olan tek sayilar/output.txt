@@ -1,0 +1,5 @@
+Girdiginiz sayiya kadar olan tek sayilarin toplami: 25
+Girdiginiz sayiya kadar olan tek sayilarin toplami: 49
+Girdiginiz sayiya kadar olan tek sayilarin toplami: 16
+Girdiginiz sayiya kadar olan tek sayilarin toplami: 16
+Girdiginiz sayiya kadar olan tek sayilarin toplami: 4

@@ -1,0 +1,9 @@
+6 Sayisi mukemmel bir sayidir.
+28 Sayisi mukemmel bir sayidir.
+11 Sayisi mukemmel bir sayi degildir.
+94 Sayisi mukemmel bir sayi degildir.
+47 Sayisi mukemmel bir sayi degildir.
+6 Sayisi mukemmel bir sayidir.
+57 Sayisi mukemmel bir sayi degildir.
+89 Sayisi mukemmel bir sayi degildir.
+44456 Sayisi mukemmel bir sayi degildir.
